@@ -1,0 +1,78 @@
+[
+  {
+    "category": "riddle",
+    "question": "What has keys but can't open locks? / Kaun si cheez ke paas keys hoti hain par lock nahi khol sakti?",
+    "options": ["Keyboard", "Lock", "Door", "Car"],
+    "answer": "Keyboard"
+  },
+  {
+    "category": "riddle",
+    "question": "What has a face and two hands but no arms or legs? / Kis cheez ka face aur hands hote hain par arms legs nahi?",
+    "options": ["Clock", "Robot", "Human", "Doll"],
+    "answer": "Clock"
+  },
+  {
+    "category": "riddle",
+    "question": "What gets wetter the more it dries? / Kaun si cheez jitni sukhati hai utni hi geeli hoti jati hai?",
+    "options": ["Towel", "Water", "Sponge", "Cloth"],
+    "answer": "Towel"
+  },
+
+  {
+    "category": "maths",
+    "question": "What is 10 + 15? / 10 + 15 kitna hota hai?",
+    "options": ["20", "25", "30", "35"],
+    "answer": "25"
+  },
+  {
+    "category": "maths",
+    "question": "What is double of 9? / 9 ka double kya hota hai?",
+    "options": ["16", "18", "20", "22"],
+    "answer": "18"
+  },
+  {
+    "category": "maths",
+    "question": "If you have 5 candies and eat 2, how many left? / Agar tumhare paas 5 candies hain aur 2 kha li to kitni bachi?",
+    "options": ["2", "3", "4", "1"],
+    "answer": "3"
+  },
+
+  {
+    "category": "gk",
+    "question": "What is the color of the sky? / Aasman ka rang kya hota hai?",
+    "options": ["Blue", "Green", "Red", "Yellow"],
+    "answer": "Blue"
+  },
+  {
+    "category": "gk",
+    "question": "How many days are there in a week? / Ek hafte me kitne din hote hain?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7"
+  },
+
+  {
+    "category": "logic",
+    "question": "Find the odd one out: Apple, Banana, Carrot, Mango / Kaun alag hai?",
+    "options": ["Apple", "Banana", "Carrot", "Mango"],
+    "answer": "Carrot"
+  },
+  {
+    "category": "logic",
+    "question": "What comes next: 1, 2, 3, 4, ? / Agla number kya hoga?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "5"
+  },
+
+  {
+    "category": "riddle",
+    "question": "What has one eye but cannot see? / Kis cheez ki ek aankh hoti hai par wo dekh nahi sakti?",
+    "options": ["Needle", "Human", "Camera", "Dog"],
+    "answer": "Needle"
+  },
+  {
+    "category": "riddle",
+    "question": "What goes up and down but never moves? / Kaun upar niche hota hai par hilta nahi?",
+    "options": ["Stairs", "Ball", "Lift", "Fan"],
+    "answer": "Stairs"
+  }
+]
